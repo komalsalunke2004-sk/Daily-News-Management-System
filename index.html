@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Daily News</h1>
+        <p>Your daily dose of the latest headlines</p>
+    </header>
+
+    <div class="page-layout">
+
+        <aside class="news-sidebar">
+            <h3>Categories</h3>
+
+            <div id="categories">
+                <button onclick="getNews('all')">All News</button>
+                <button onclick="getNews('india')">India</button>
+                <button onclick="getNews('business')">Business</button>
+                <button onclick="getNews('technology')">Technology</button>
+                <button onclick="getNews('sports')">Sports</button>
+                <button onclick="getNews('entertainment')">Entertainment</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search news...">
+            </div>
+
+            <h2 class="section-title">Latest News</h2>
+
+            <div id="news-container"></div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
